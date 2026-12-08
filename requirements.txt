@@ -1,0 +1,7 @@
+aiogram>=3.13,<4
+SQLAlchemy[asyncio]>=2.0,<3
+aiosqlite>=0.20
+APScheduler>=3.10,<4
+python-dotenv>=1.0
+aiohttp-socks>=0.8   # для PROXY в .env
+tzdata              # база часовых поясов (на Windows и в slim-образах хостинга её нет)
